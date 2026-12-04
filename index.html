@@ -36,15 +36,8 @@
 .flow article::after { counter-increment: f; content: "0" counter(f); position: absolute; right: 20px; top: 18px; font: 700 12px/1 var(--mono); letter-spacing: .14em; color: var(--mute); }
 .flow svg { width: 46px; height: 46px; }
 .flow p { color: var(--mute); font-size: 16px; }
-.guides { margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.guide { border-radius: 22px; padding: 22px 24px; background: var(--ink); color: #fff; display: grid; gap: 6px; }
-.guide small { font: 700 11px/1 var(--mono); letter-spacing: .18em; color: var(--acc); text-transform: uppercase; }
-.guide b { font: 760 22px/1.2 var(--display); font-stretch: 108%; }
-.guide p { color: var(--mute-d); font-size: 15px; }
-.depts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
-.depts span { font: 600 13px/1 var(--body); padding: 8px 12px; border-radius: 99px; background: rgba(255, 255, 255, .1); }
 @media (max-width: 960px) { .flow { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .flow, .guides { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .flow { grid-template-columns: 1fr; } }
 
 /* meet the team: a short pointer to the Team page */
 .team-teaser { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
@@ -75,7 +68,7 @@
 .proj-media .chip { position: absolute; right: 18px; top: 18px; z-index: 1; font: 700 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; background: var(--pc-acc); color: var(--pc-ink); padding: 9px 12px; border-radius: 99px; }
 @media (max-width: 900px) { .proj { grid-template-columns: 1fr; min-height: 0; } .proj-media { height: 260px; order: -1; } .proj-media::after { background: linear-gradient(0deg, var(--pc-bg) 0%, transparent 45%); } .proj-stats { grid-template-columns: 1fr 1fr 1fr; } }
 
-/* where we've been: the first project large, the rest in a grid */
+/* where we've been: newest first, the first project (Chirag) large at the end */
 .legacy-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 56px; }
 .past { border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px; min-height: 300px; background: var(--ink); color: #fff; box-shadow: inset 0 0 0 1px var(--line); }
 .past .yr { font: 700 12px/1.4 var(--mono); letter-spacing: .18em; color: var(--acc); }
@@ -83,11 +76,11 @@
 .past p { color: var(--mute-d); font-size: 15.5px; }
 .past .big { font: 900 clamp(34px, 3.4vw, 48px)/1 var(--display); font-stretch: 112%; letter-spacing: -.03em; color: var(--acc); margin-top: auto; padding-top: 8px; }
 .past .big small { display: block; font: 600 13px/1.3 var(--body); letter-spacing: 0; color: var(--mute-d); margin-top: 6px; }
-.past:first-child { grid-column: span 2; background: var(--acc); color: var(--acc-ink); box-shadow: none; }
-.past:first-child p, .past:first-child .big small { color: color-mix(in srgb, var(--acc-ink) 75%, transparent); }
-.past:first-child .yr, .past:first-child .big { color: var(--acc-ink); }
+.past.feature { grid-column: span 2; background: var(--acc); color: var(--acc-ink); box-shadow: none; }
+.past.feature p, .past.feature .big small { color: color-mix(in srgb, var(--acc-ink) 75%, transparent); }
+.past.feature .yr, .past.feature .big { color: var(--acc-ink); }
 @media (max-width: 1100px) { .legacy-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .legacy-grid { grid-template-columns: 1fr; } .past:first-child { grid-column: auto; } .past { min-height: 0; } }
+@media (max-width: 600px) { .legacy-grid { grid-template-columns: 1fr; } .past.feature { grid-column: auto; } .past { min-height: 0; } }
 
 /* wins */
 .wins { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 228px), 1fr)); gap: 12px; margin-top: 56px; }
@@ -151,7 +144,7 @@
   <small>On this page</small>
   <a class="sub" href="#about">About us</a>
   <a class="sub" href="#chapter">How we work</a>
-  <a class="sub" href="#projects">Our projects</a>
+  <a class="sub" href="#projects">Current projects</a>
   <a class="sub" href="#legacy">Our story</a>
   <a class="sub" href="#wins">Wins</a>
   <a class="sub" href="#life">Life at Enactus</a>
@@ -183,21 +176,6 @@
   </div>
 </section>
 
-<!-- STATS -->
-<section class="stats" id="impact">
-  <div class="wrap">
-    <div class="stats-head">
-      <h2>Seventeen years of entrepreneurial action.</h2>
-      <p>Every project starts with a community and ends with a business that can run without us.</p>
-    </div>
-    <div class="stat-grid three">
-      <div class="stat" data-reveal><div class="big"><span class="count" data-to="17">17</span><small>years</small></div><h4>Of projects</h4><p>Since Project Chirag in 2009.</p></div>
-      <div class="stat" data-reveal style="--d:80ms"><div class="big"><span class="count" data-to="80000">80,000</span><small>+</small></div><h4>Beneficiaries reached</h4><p>By Project Inaayat, across 200+ sessions.</p></div>
-      <div class="stat" data-reveal style="--d:160ms"><div class="big"><span class="count" data-to="7000">7,000</span><small>kg</small></div><h4>Ocean waste recovered</h4><p>By Project Sanchay from Mumbai's coast.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ABOUT US -->
 <section class="sec" id="about">
   <div class="wrap">
@@ -223,10 +201,6 @@
       <article data-reveal style="--d:160ms"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="16" cy="16" r="6"/><circle cx="31" cy="16" r="6"/><path d="M5 38c0-7 5-12 11-12s11 5 11 12M24 30c2-3 4-4 7-4 6 0 10 5 10 12"/></svg><h3>Run it together</h3><p>The community does the work and earns from it: stitching kits, recovering plastic.</p></article>
       <article data-reveal style="--d:240ms"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34 18 22l8 8 14-16"/><path d="M30 14h10v10"/></svg><h3>Measure and grow</h3><p>Count the kilos, the kits and the lives, then take it further each year.</p></article>
     </div>
-    <div class="guides">
-      <div class="guide" data-reveal><small>Guided by</small><b>Dr. Pooja Ramchandani, Principal, and Darshit Shah, Teacher-in-Charge</b><p>H.R. College of Commerce &amp; Economics, Mumbai.</p></div>
-      <div class="guide" data-reveal style="--d:80ms"><small>Run by students</small><b>Teams that run it like a company</b><div class="depts"><span>Operations</span><span>Business Development</span><span>Finance</span><span>Events</span><span>Social Media</span></div></div>
-    </div>
   </div>
 </section>
 
@@ -234,7 +208,7 @@
 <section class="sec dark" id="projects">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Our projects</span>
+      <span class="eyebrow">Current projects</span>
       <h2>Real change, on the ground.</h2>
       <p class="lede">Scroll through them, then open each one for the whole story.</p>
     </div>
@@ -244,7 +218,7 @@
           <div>
             <span class="k">Since 2018 · menstrual health</span>
             <h3>Inaayat<span>.</span></h3>
-            <p>Menstrual hygiene sessions with schools and NGOs, and reusable sanitary kits stitched by women from underserved communities. India's first chapter under Days for Girls.</p>
+            <p>Seeing the opportunity to improve the current sanitary conditions of women and eliminate all the systemic myths of the natural process of menstruation, the team launched Project Inaayat in April 2018. With two major aspects to the project first being the manufacturing of sanitary napkins and second, conducting menstrual hygiene management sessions and breaking taboos surrounding periods.</p>
             <a class="go" href="inaayat.html">Explore Inaayat <span aria-hidden="true">→</span></a>
           </div>
           <div class="proj-stats">
@@ -260,7 +234,7 @@
           <div>
             <span class="k">Since 2025 · ocean waste</span>
             <h3>Sanchay<span>.</span></h3>
-            <p>We recover plastic from Mumbai's coastline, send it for recycling, and create paid work for women waste-pickers. Plastic credits keep it going.</p>
+            <p>Walks along the beach are free therapy, right? Maybe not when our coastlines are being consumed by the massive amounts of plastic waste washing ashore. At Enactus HRC they saw a gap in the waste management loop, one that could be transformed into an opportunity. Project Sanchay was born from a simple idea: empower the people already working at the heart of the waste ecosystem, give plastic a second life, and create value from what is otherwise discarded.</p>
             <a class="go" href="sanchay.html">Explore Sanchay <span aria-hidden="true">→</span></a>
           </div>
           <div class="proj-stats">
@@ -283,13 +257,13 @@
       <h2>Seventeen years, one idea at a time.</h2>
     </div>
     <div class="legacy-grid">
-      <article class="past" data-reveal><span class="yr">2009 – 2012 · OUR FIRST PROJECT</span><h3>Chirag</h3><p>"Light for All": differently-abled communities assembled, tested and maintained solar lamps for villages without grid power. It took us to the Enactus World Cup 2012, 3rd among 36 nations, and became the Chirag Rural Development Foundation.</p><div class="big">3rd<small>of 36 nations at the Enactus World Cup 2012</small></div></article>
+      <article class="past" data-reveal><span class="yr">2024 – 25</span><h3>Samudra Manthan</h3><p>Recycling ghost nets and supporting Mumbai's fishing communities. Its waste-offsetting pilots grew into Project Sanchay.</p><div class="big">Best Innovation<small>Envision 2025, IIT Roorkee</small></div></article>
+      <article class="past" data-reveal style="--d:80ms"><span class="yr">LIVELIHOOD</span><h3>Aajeevika</h3><p>"Livelihood": rural women of Maharashtra trained as seamstresses, making zero-waste bags, scrunchies and pouches from fabric cut-offs.</p><div class="big">2,000<small>bags sold</small></div></article>
+      <article class="past" data-reveal style="--d:160ms"><span class="yr">EARLIER</span><h3>Jalvruddhi</h3><p>Low-cost water filters for rural families, sold through community champions trained in the village, with sessions on water conservation.</p><div class="big">H₂O<small>clean water, run by the village</small></div></article>
+      <article class="past" data-reveal style="--d:240ms"><span class="yr">EARLIER</span><h3>Saarthi</h3><p>Literacy and English proficiency for underprivileged communities.</p><div class="big">ABC<small>language as a way up</small></div></article>
+      <article class="past" data-reveal><span class="yr">2015</span><h3>The Peach Vibe</h3><p>Aasha's next phase: workplace wellness sessions for companies, delivered by women from the community as massage therapists.</p><div class="big">2-in-1<small>less stress at work, more jobs for women</small></div></article>
       <article class="past" data-reveal style="--d:80ms"><span class="yr">2012 – 2015</span><h3>Aasha</h3><p>Trained women from underprivileged communities as skilled beauty professionals, so they could earn for their families.</p><div class="big">50+<small>women trained</small></div></article>
-      <article class="past" data-reveal style="--d:160ms"><span class="yr">2015</span><h3>The Peach Vibe</h3><p>Aasha's next phase: workplace wellness sessions for companies, delivered by women from the community as massage therapists.</p><div class="big">2-in-1<small>less stress at work, more jobs for women</small></div></article>
-      <article class="past" data-reveal><span class="yr">EARLIER</span><h3>Saarthi</h3><p>Literacy and English proficiency for underprivileged communities.</p><div class="big">ABC<small>language as a way up</small></div></article>
-      <article class="past" data-reveal style="--d:80ms"><span class="yr">EARLIER</span><h3>Jalvruddhi</h3><p>Low-cost water filters for rural families, sold through community champions trained in the village, with sessions on water conservation.</p><div class="big">H₂O<small>clean water, run by the village</small></div></article>
-      <article class="past" data-reveal style="--d:160ms"><span class="yr">LIVELIHOOD</span><h3>Aajeevika</h3><p>"Livelihood": rural women of Maharashtra trained as seamstresses, making zero-waste bags, scrunchies and pouches from fabric cut-offs.</p><div class="big">2,000<small>bags sold</small></div></article>
-      <article class="past" data-reveal style="--d:240ms"><span class="yr">2024 – 25</span><h3>Samudra Manthan</h3><p>Recycling ghost nets and supporting Mumbai's fishing communities. Its waste-offsetting pilots grew into Project Sanchay.</p><div class="big">Best Innovation<small>Envision 2025, IIT Roorkee</small></div></article>
+      <article class="past feature" data-reveal style="--d:160ms"><span class="yr">2009 – 2012 · OUR FIRST PROJECT</span><h3>Chirag</h3><p>"Light for All": differently-abled communities assembled, tested and maintained solar lamps for villages without grid power. It took us to the Enactus World Cup 2012, 3rd among 36 nations, and became the Chirag Rural Development Foundation.</p><div class="big">3rd<small>of 36 nations at the Enactus World Cup 2012</small></div></article>
     </div>
   </div>
 </section>
@@ -398,7 +372,7 @@
       </div>
       <div>
         <h4>Explore</h4>
-        <ul><li><a href="#about">About Enactus</a></li><li><a href="#projects">Our projects</a></li><li><a href="inaayat.html">Project Inaayat</a></li><li><a href="sanchay.html">Project Sanchay</a></li><li><a href="events.html">Events</a></li><li><a href="team.html">Meet the team</a></li><li><a href="contact.html">Contact us</a></li><li><a href="#join">Join us</a></li></ul>
+        <ul><li><a href="#about">About Enactus</a></li><li><a href="#projects">Current projects</a></li><li><a href="inaayat.html">Project Inaayat</a></li><li><a href="sanchay.html">Project Sanchay</a></li><li><a href="events.html">Events</a></li><li><a href="team.html">Meet the team</a></li><li><a href="contact.html">Contact us</a></li><li><a href="#join">Join us</a></li></ul>
       </div>
       <div>
         <h4>Follow</h4>
