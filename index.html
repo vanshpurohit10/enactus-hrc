@@ -30,15 +30,6 @@
 .sec-head.about { max-width: 920px; gap: 26px; }
 .sec-head.about .lede { max-width: 66ch; }
 
-/* how a chapter works */
-.flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 56px; counter-reset: f; }
-.flow article { position: relative; border-radius: 22px; padding: 26px; background: #fff; display: grid; gap: 12px; align-content: start; box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 18px 40px -26px rgba(0, 0, 0, .3); }
-.flow article::after { counter-increment: f; content: "0" counter(f); position: absolute; right: 20px; top: 18px; font: 700 12px/1 var(--mono); letter-spacing: .14em; color: var(--mute); }
-.flow svg { width: 46px; height: 46px; }
-.flow p { color: var(--mute); font-size: 16px; }
-@media (max-width: 960px) { .flow { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .flow { grid-template-columns: 1fr; } }
-
 /* meet the team: a short pointer to the Team page */
 .team-teaser { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
 .team-thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: 100%; max-width: 440px; justify-self: end; }
@@ -143,7 +134,6 @@
   <a href="contact.html">Contact us</a>
   <small>On this page</small>
   <a class="sub" href="#about">About us</a>
-  <a class="sub" href="#chapter">How we work</a>
   <a class="sub" href="#projects">Current projects</a>
   <a class="sub" href="#legacy">Our story</a>
   <a class="sub" href="#wins">Wins</a>
@@ -183,23 +173,6 @@
       <span class="eyebrow">About us</span>
       <p class="lede" data-reveal>Through innovation, business thinking and community-led initiatives, we work towards addressing pressing social and environmental challenges while creating sustainable solutions that empower communities. Our approach combines entrepreneurial strategy with a strong understanding of real-world needs, enabling us to build solutions that are impactful, scalable and economically sustainable. As we continue to grow, we strive to be a platform for young changemakers to translate ideas into action and create lasting impact.</p>
       <p class="statement" data-reveal>Because we believe in building a better world, not just for today, but for generations to come.</p>
-    </div>
-  </div>
-</section>
-
-<!-- HOW A CHAPTER WORKS -->
-<section class="sec sand" id="chapter">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">How we work</span>
-      <h2>Not charity. A business that lasts.</h2>
-      <p class="lede">We work with communities at the grassroots and build sustainable business models with them. Our projects have reached more than seven states.</p>
-    </div>
-    <div class="flow">
-      <article data-reveal><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="20" cy="20" r="12"/><path d="m29 29 10 10"/></svg><h3>Find a need</h3><p>Visit the community first. Our Charoti visit found 80% of women without adequate sanitary facilities.</p></article>
-      <article data-reveal style="--d:80ms"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 36h34M10 36V24m10 12V16m10 20V20m10 16V8"/></svg><h3>Build the model</h3><p>Design a product or service that pays for itself: kits, credits, products people want to buy.</p></article>
-      <article data-reveal style="--d:160ms"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="16" cy="16" r="6"/><circle cx="31" cy="16" r="6"/><path d="M5 38c0-7 5-12 11-12s11 5 11 12M24 30c2-3 4-4 7-4 6 0 10 5 10 12"/></svg><h3>Run it together</h3><p>The community does the work and earns from it: stitching kits, recovering plastic.</p></article>
-      <article data-reveal style="--d:240ms"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34 18 22l8 8 14-16"/><path d="M30 14h10v10"/></svg><h3>Measure and grow</h3><p>Count the kilos, the kits and the lives, then take it further each year.</p></article>
     </div>
   </div>
 </section>
