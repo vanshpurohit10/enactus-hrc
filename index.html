@@ -59,7 +59,7 @@
 .proj-media .chip { position: absolute; right: 18px; top: 18px; z-index: 1; font: 700 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; background: var(--pc-acc); color: var(--pc-ink); padding: 9px 12px; border-radius: 99px; }
 @media (max-width: 900px) { .proj { grid-template-columns: 1fr; min-height: 0; } .proj-media { height: 260px; order: -1; } .proj-media::after { background: linear-gradient(0deg, var(--pc-bg) 0%, transparent 45%); } .proj-stats { grid-template-columns: 1fr 1fr 1fr; } }
 
-/* where we've been: newest first, the first project (Chirag) large at the end */
+/* where we've been: newest first */
 .legacy-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 56px; }
 .past { border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px; min-height: 300px; background: var(--ink); color: #fff; box-shadow: inset 0 0 0 1px var(--line); }
 .past .yr { font: 700 12px/1.4 var(--mono); letter-spacing: .18em; color: var(--acc); }
@@ -67,11 +67,8 @@
 .past p { color: var(--mute-d); font-size: 15.5px; }
 .past .big { font: 900 clamp(34px, 3.4vw, 48px)/1 var(--display); font-stretch: 112%; letter-spacing: -.03em; color: var(--acc); margin-top: auto; padding-top: 8px; }
 .past .big small { display: block; font: 600 13px/1.3 var(--body); letter-spacing: 0; color: var(--mute-d); margin-top: 6px; }
-.past.feature { grid-column: span 2; background: var(--acc); color: var(--acc-ink); box-shadow: none; }
-.past.feature p, .past.feature .big small { color: color-mix(in srgb, var(--acc-ink) 75%, transparent); }
-.past.feature .yr, .past.feature .big { color: var(--acc-ink); }
 @media (max-width: 1100px) { .legacy-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .legacy-grid { grid-template-columns: 1fr; } .past.feature { grid-column: auto; } .past { min-height: 0; } }
+@media (max-width: 600px) { .legacy-grid { grid-template-columns: 1fr; } .past { min-height: 0; } }
 
 /* wins */
 .wins { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 228px), 1fr)); gap: 12px; margin-top: 56px; }
@@ -90,10 +87,6 @@
 .press { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 18px 22px; border-radius: 16px; background: var(--ink); color: #fff; }
 .press b { font: 700 12px/1 var(--mono); letter-spacing: .18em; color: var(--acc); text-transform: uppercase; }
 .press a { color: #fff; }
-
-/* life at Enactus */
-.life-tags { margin-top: 8px; }
-.life-tags small { display: block; font: 700 11px/1 var(--mono); letter-spacing: .2em; color: var(--mute-d); text-transform: uppercase; margin-bottom: 14px; }
 
 .join-card { display: grid; gap: 12px; }
 .join-card a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; padding: 22px 24px; border-radius: 20px; text-decoration: none; color: inherit; background: color-mix(in srgb, var(--deep) 70%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--line); transition: border-color .2s; }
@@ -236,7 +229,7 @@
       <article class="past" data-reveal style="--d:240ms"><span class="yr">EARLIER</span><h3>Saarthi</h3><p>Literacy and English proficiency for underprivileged communities.</p><div class="big">ABC<small>language as a way up</small></div></article>
       <article class="past" data-reveal><span class="yr">2015</span><h3>The Peach Vibe</h3><p>Aasha's next phase: workplace wellness sessions for companies, delivered by women from the community as massage therapists.</p><div class="big">2-in-1<small>less stress at work, more jobs for women</small></div></article>
       <article class="past" data-reveal style="--d:80ms"><span class="yr">2012 – 2015</span><h3>Aasha</h3><p>Trained women from underprivileged communities as skilled beauty professionals, so they could earn for their families.</p><div class="big">50+<small>women trained</small></div></article>
-      <article class="past feature" data-reveal style="--d:160ms"><span class="yr">2009 – 2012 · OUR FIRST PROJECT</span><h3>Chirag</h3><p>"Light for All": differently-abled communities assembled, tested and maintained solar lamps for villages without grid power. It took us to the Enactus World Cup 2012, 3rd among 36 nations, and became the Chirag Rural Development Foundation.</p><div class="big">3rd<small>of 36 nations at the Enactus World Cup 2012</small></div></article>
+      <article class="past" data-reveal style="--d:160ms"><span class="yr">2009 – 2012 · OUR FIRST PROJECT</span><h3>Chirag</h3><p>"Light for All": differently-abled communities assembled, tested and maintained solar lamps for villages without grid power. It took us to the Enactus World Cup 2012, 3rd among 36 nations, and became the Chirag Rural Development Foundation.</p><div class="big">3rd<small>of 36 nations at the Enactus World Cup 2012</small></div></article>
     </div>
   </div>
 </section>
@@ -270,11 +263,6 @@
     <div class="sec-head">
       <span class="eyebrow">Life at Enactus</span>
       <h2>The people behind the projects.</h2>
-      <p class="lede">Clean-ups at sunrise, village sessions, stalls at every fest, and Synapse, our flagship entrepreneurship conclave, with panel discussions and a competition built around real-world social challenges. Tap a photo to see it bigger.</p>
-      <div class="life-tags">
-        <small>A year at Enactus HRC</small>
-        <div class="tags"><span>Village campaigns</span><span>Beach clean-ups</span><span>MHM sessions</span><span>Synapse</span><span>Nationals</span><span>Stalls</span><span>Case competitions</span><span>Webinars</span><span>Icebreakers</span><span>Pitches</span></div>
-      </div>
     </div>
     <div class="gal" id="gal"></div>
     <div class="vids">
