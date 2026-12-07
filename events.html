@@ -26,6 +26,12 @@
 .syn-parts article { background: #fff; border-radius: 20px; padding: 22px 24px; display: grid; gap: 8px; box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 18px 40px -26px rgba(0, 0, 0, .3); }
 .syn-parts h3 { font-size: 21px; }
 .syn-parts p { color: var(--mute); font-size: 16px; }
+/* event photos: four in a row, two on phones */
+.ev-photos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 48px; }
+.ev-photos.five { grid-template-columns: repeat(5, 1fr); }
+.ev-photos figure { margin: 0; aspect-ratio: 4 / 5; border-radius: 16px; overflow: hidden; background: var(--ink); }
+.ev-photos img, .ev-photos video { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 760px) { .ev-photos, .ev-photos.five { grid-template-columns: 1fr 1fr; gap: 8px; } .ev-photos.five figure:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; } }
 @media (max-width: 860px) { .synapse-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -59,6 +65,8 @@
   <a href="contact.html">Contact us</a>
   <small>On this page</small>
   <a class="sub" href="#synapse">Synapse</a>
+  <a class="sub" href="#family-day">Family Day</a>
+  <a class="sub" href="#go-flo-run">Go Flo Run</a>
   <a class="btn btn-y" href="index.html#join">Join Enactus</a>
 </nav>
 
@@ -68,7 +76,7 @@
   <div class="wrap">
     <span class="eyebrow">Events</span>
     <h1>Our events.</h1>
-    <p class="lede">Synapse, our flagship entrepreneurship conclave, brings together aspiring entrepreneurs, industry professionals and young changemakers.</p>
+    <p class="lede">Synapse, our flagship entrepreneurship conclave, brings together aspiring entrepreneurs, industry professionals and young changemakers. We also run and take part in events like Family Day and the Go Flo Run.</p>
   </div>
 </section>
 
@@ -86,6 +94,49 @@
       <article data-reveal><h3>Panel discussions</h3><p>The conclave creates an engaging space for thought-provoking panel discussions, where accomplished speakers share their insights, experiences and perspectives on entrepreneurship, sustainability and the evolving business landscape.</p></article>
       <article data-reveal style="--d:80ms"><h3>The flagship competition</h3><p>At its heart lies SYNAPSE's flagship competition, which challenges participants to think creatively, approach real-world social challenges with an entrepreneurial mindset and present innovative ideas with conviction.</p></article>
       <article data-reveal style="--d:160ms"><h3>Why it matters</h3><p>Through meaningful conversations, intellectual exchange and a spirit of healthy competition, SYNAPSE aims to inspire fresh perspectives, foster collaboration and empower the next generation of leaders to turn ideas into meaningful impact.</p></article>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="ev-photos">
+      <figure data-reveal><img src="assets/synapse-stage.jpg" alt="The Synapse stage, with its name spelt out on yellow boxes" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/synapse-panel.jpg" alt="The panel discussion at Synapse: From Idea to Impact" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/synapse-audience.jpg" alt="Students in the audience at Synapse" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/synapse-moderator.jpg" alt="The moderator and a panellist at Synapse" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAMILY DAY -->
+<section class="sec" id="family-day">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">With Alambana Foundation and Sketch &amp; Oar</span>
+      <h2>Family Day.</h2>
+      <p class="lede">Umeed presents Family Day, with Enactus H.R. College, Alambana Foundation and Sketch &amp; Oar.</p>
+    </div>
+    <div class="ev-photos five">
+      <figure data-reveal><video src="assets/family-day.mp4" controls muted playsinline preload="metadata" aria-label="A short video from Family Day"></video></figure>
+      <figure data-reveal><img src="assets/family-day-banner.jpg" alt="The Family Day banner: Umeed presents Family Day, with Enactus H.R. College, Alambana Foundation and Sketch & Oar" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/family-day-ground.jpg" alt="Stalls and seating on the ground at Family Day" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/family-day-stalls.jpg" alt="Team Enactus HRC in front of the stalls at Family Day" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/family-day-team.jpg" alt="Team Enactus HRC at Family Day" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- GO FLO RUN -->
+<section class="sec dark" id="go-flo-run">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Stayfree Go Flo Run</span>
+      <h2>Go Flo Run.</h2>
+      <p class="lede">Our team at the Stayfree Go Flo Run.</p>
+    </div>
+    <div class="ev-photos">
+      <figure data-reveal><img src="assets/go-flo-run-team.jpg" alt="Team Enactus HRC at the Stayfree Go Flo Run" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/go-flo-run-stage.jpg" alt="On stage at the Go Flo Run" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/go-flo-run-track.jpg" alt="The running track at the Go Flo Run at sunset" loading="lazy"></figure>
+      <figure data-reveal><img src="assets/go-flo-run-selfie.jpg" alt="A selfie with runners at the Go Flo Run" loading="lazy"></figure>
     </div>
   </div>
 </section>
