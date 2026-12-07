@@ -21,19 +21,23 @@
 <link rel="stylesheet" href="assets/enactus.css?v=7">
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.EN)document.documentElement.classList.remove('js')},4000)</script>
 <style>
-/* team: photo cards; leadership first, then one group per department */
-.members { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; }
-.members.lead { margin-top: 48px; grid-template-columns: repeat(2, 1fr); max-width: 600px; }
-.member { display: grid; gap: 4px; align-content: start; }
+/* team: the presidents on top, then every department side by side under them (the team's sketch) */
+#leadership .sec-head { margin: 0 auto; text-align: center; justify-items: center; }
+.members { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.members.lead { margin-top: 44px; }
+.member { width: 210px; display: grid; gap: 4px; align-content: start; text-align: center; }
 .member figure { margin: 0 0 10px; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; background: var(--ink); }
 .member img { width: 100%; height: 100%; object-fit: cover; }
-.member h3 { font-size: 20px; }
-.member p { color: var(--mute); font-size: 14.5px; }
-.depts { display: grid; gap: 56px; margin-top: 48px; }
-.dept { display: grid; gap: 18px; }
-.dept .members { grid-template-columns: repeat(auto-fill, minmax(200px, 220px)); }
-.dept-name { font: 800 clamp(22px, 2.2vw, 28px)/1.1 var(--display); font-stretch: 108%; color: var(--text); padding-bottom: 12px; border-bottom: 1px solid color-mix(in srgb, var(--text) 14%, transparent); }
-@media (max-width: 700px) { .members.lead, .dept .members { grid-template-columns: 1fr 1fr; } }
+.member h3 { font-size: 19px; }
+.member p { color: var(--mute); font-size: 14px; }
+.depts { display: flex; flex-wrap: wrap; justify-content: center; gap: 44px 40px; margin-top: 64px; padding-top: 40px; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
+.dept { display: grid; gap: 14px; justify-items: center; align-content: start; }
+.dept .members { flex-wrap: nowrap; }
+.dept-name { font: 700 12px/1 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--sea); }
+@media (max-width: 700px) {
+  .member { width: calc(50vw - 28px); }
+  .dept .members { flex-wrap: wrap; }
+}
 </style>
 </head>
 <body>
@@ -81,22 +85,12 @@
 <section class="sec" id="leadership">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Leadership</span>
-      <h2>Our presidents.</h2>
+      <span class="eyebrow">Meet our team</span>
+      <h2>Our presidents and teams.</h2>
     </div>
     <div class="members lead">
         <article class="member" data-reveal><figure><img src="assets/team-vaishnavi-chaturvedi.jpg" alt="Vaishnavi Chaturvedi, President" loading="lazy"></figure><h3>Vaishnavi Chaturvedi</h3><p>President</p></article>
         <article class="member" data-reveal><figure><img src="assets/team-bhavika-jhawar.jpg" alt="Bhavika Jhawar, President" loading="lazy"></figure><h3>Bhavika Jhawar</h3><p>President</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- DEPARTMENTS -->
-<section class="sec sand" id="departments">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Departments</span>
-      <h2>The teams that run it.</h2>
     </div>
     <div class="depts">
       <div class="dept">
@@ -134,6 +128,7 @@
     </div>
   </div>
 </section>
+
 </main>
 
 <footer class="foot">
