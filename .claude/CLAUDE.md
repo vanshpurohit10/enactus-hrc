@@ -71,5 +71,5 @@ preview but work on the live site.
   video outro. Hosting stays free on GitHub Pages; buy the domain on the club's email with auto-renew.
 - A contact email for sponsors; pages for products, events and the team; a press page.
 - Speed: photos are about 3.5 MB per page; convert to WebP at display sizes.
-- SEO: sitemap.xml, robots.txt, canonical tags.
+- SEO done (Dec 2026): robots.txt, sitemap.xml (update lastmod and add any new page), canonical tags on every page, Organization JSON-LD on home. Next step only the user can do: add enactushrc.com in Google Search Console and submit the sitemap.
 - Login/accounts would need a service such as Firebase or Supabase; GitHub Pages only serves files.

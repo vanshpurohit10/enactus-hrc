@@ -14,6 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://enactushrc.com/events.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0e'/%3E%3Cpath d='M8 23 16 7l8 16z' fill='%23FFC21A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +34,10 @@
 .ev-photos img, .ev-photos video { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 760px) { .ev-photos, .ev-photos.five { grid-template-columns: 1fr 1fr; gap: 8px; } .ev-photos.five figure:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; } }
 @media (max-width: 860px) { .synapse-grid { grid-template-columns: 1fr; } }
+.ev-videos { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 16px; margin-top: 48px; }
+.ev-videos figure { margin: 0; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: #000; }
+.ev-videos video { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 700px) { .ev-videos { grid-template-columns: 1fr 1fr; gap: 10px; } }
 </style>
 </head>
 <body>
@@ -67,6 +72,7 @@
   <a class="sub" href="#synapse">Synapse</a>
   <a class="sub" href="#family-day">Family Day</a>
   <a class="sub" href="#go-flo-run">Go Flo Run</a>
+  <a class="sub" href="#fundraising">Fundraising</a>
   <a class="btn btn-y" href="index.html#join">Join Enactus</a>
 </nav>
 
@@ -76,7 +82,7 @@
   <div class="wrap">
     <span class="eyebrow">Events</span>
     <h1>Our events.</h1>
-    <p class="lede">Synapse, our flagship entrepreneurship conclave, brings together aspiring entrepreneurs, industry professionals and young changemakers. We also run and take part in events like Family Day and the Go Flo Run.</p>
+    <p class="lede">Synapse, our flagship entrepreneurship conclave, brings together aspiring entrepreneurs, industry professionals and young changemakers. We also run and take part in events like Family Day, the Go Flo Run and fundraising for Project Inaayat.</p>
   </div>
 </section>
 
@@ -137,6 +143,20 @@
       <figure data-reveal><img src="assets/go-flo-run-stage.jpg" alt="On stage at the Go Flo Run" loading="lazy"></figure>
       <figure data-reveal><img src="assets/go-flo-run-track.jpg" alt="The running track at the Go Flo Run at sunset" loading="lazy"></figure>
       <figure data-reveal><img src="assets/go-flo-run-selfie.jpg" alt="A selfie with runners at the Go Flo Run" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+<!-- FUNDRAISING -->
+<section class="sec sand" id="fundraising">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">For Project Inaayat</span>
+      <h2>Fundraising.</h2>
+      <p class="lede">Our team raises funds for the Inaayat kits we take to communities.</p>
+    </div>
+    <div class="ev-videos">
+      <figure data-reveal><video src="assets/fundraising-1.mp4" poster="assets/fundraising-1.jpg" controls playsinline preload="none" aria-label="Fundraising for Project Inaayat, video 1"></video></figure>
+      <figure data-reveal style="--d:80ms"><video src="assets/fundraising-2.mp4" poster="assets/fundraising-2.jpg" controls playsinline preload="none" aria-label="Fundraising for Project Inaayat, video 2"></video></figure>
     </div>
   </div>
 </section>
