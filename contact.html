@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact us · Enactus H.R. College</title>
-<meta name="description" content="Contact Enactus H.R. College through its presidents, Vaishnavi Chaturvedi and Bhavika Jhawar.">
+<meta name="description" content="Contact Enactus H.R. College: join the team, sponsor Inaayat kits, buy Sanchay plastic credits or follow us on Instagram.">
 <meta name="theme-color" content="#0b0b0e">
 <meta property="og:title" content="Contact us · Enactus H.R. College">
-<meta property="og:description" content="Contact Enactus H.R. College through its presidents, Vaishnavi Chaturvedi and Bhavika Jhawar.">
+<meta property="og:description" content="Contact Enactus H.R. College: join the team, sponsor Inaayat kits, buy Sanchay plastic credits or follow us on Instagram.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://enactushrc.com/contact.html">
 <meta property="og:image" content="https://enactushrc.com/assets/og-home.jpg">
@@ -21,18 +21,15 @@
 <link rel="stylesheet" href="assets/enactus.css?v=7">
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.EN)document.documentElement.classList.remove('js')},4000)</script>
 <style>
-/* contact: one card per president */
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.contact-card { display: grid; grid-template-columns: 120px 1fr; gap: 22px; align-items: start; padding: clamp(20px, 2.6vw, 30px); border-radius: 22px; background: #fff; box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 18px 40px -26px rgba(0, 0, 0, .3); }
-.contact-card img { width: 120px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; }
-.contact-card h2 { font-size: clamp(24px, 2.4vw, 30px); margin-top: 8px; }
-.contact-card .role { font: 700 12px/1 var(--mono); letter-spacing: .2em; color: var(--mute); text-transform: uppercase; }
-.contact-card dl { margin: 18px 0 0; display: grid; gap: 12px; }
-.contact-card dt { font: 700 11px/1 var(--mono); letter-spacing: .16em; color: var(--mute); text-transform: uppercase; margin-bottom: 4px; }
-.contact-card dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
-.contact-card dd a { text-decoration-color: var(--acc); text-underline-offset: 3px; }
-@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
-@media (max-width: 420px) { .contact-card { grid-template-columns: 88px 1fr; gap: 16px; } .contact-card img { width: 88px; } }
+/* contact: the same band as the end of the home page, as a full page */
+.contact-band { min-height: 100svh; display: grid; align-items: center; padding-top: calc(76px + clamp(48px, 6vw, 88px)); }
+.join-card { display: grid; gap: 12px; }
+.join-card a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; padding: 22px 24px; border-radius: 20px; text-decoration: none; color: inherit; background: color-mix(in srgb, var(--deep) 70%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--line); transition: border-color .2s; }
+.join-card a:hover { border-color: var(--acc); }
+.join-card small { font: 700 11px/1 var(--mono); letter-spacing: .18em; color: var(--acc); text-transform: uppercase; }
+.join-card b { display: block; font: 800 23px/1.2 var(--display); font-stretch: 108%; margin-top: 6px; }
+.join-card span { color: var(--mute-d); font-size: 14px; }
+.join-card i { font-style: normal; font-size: 24px; }
 </style>
 </head>
 <body>
@@ -67,40 +64,24 @@
 </nav>
 
 <main>
-<!-- PAGE HEAD -->
-<section class="page-head dark" id="top">
-  <div class="wrap">
-    <span class="eyebrow">Contact us</span>
-    <h1>Get in touch.</h1>
-    <p class="lede">For partnerships, sponsorships, events or anything else, reach our presidents directly.</p>
-  </div>
-</section>
-
-<!-- PRESIDENTS -->
-<section class="sec sand" id="contacts">
-  <div class="wrap contact-grid">
-      <article class="contact-card" data-reveal>
-        <img src="assets/president-vaishnavi-chaturvedi.jpg" alt="Vaishnavi Chaturvedi" loading="lazy">
-        <div>
-          <span class="role">President</span>
-          <h2>Vaishnavi Chaturvedi</h2>
-          <dl>
-            <div><dt>Phone</dt><dd><a href="tel:+919137108995">+91 91371 08995</a></dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:vaishnavichaturvedi@gmail.com">vaishnavichaturvedi@gmail.com</a></dd></div>
-          </dl>
-        </div>
-      </article>
-      <article class="contact-card" data-reveal>
-        <img src="assets/president-bhavika-jhawar.jpg" alt="Bhavika Jhawar" loading="lazy">
-        <div>
-          <span class="role">President</span>
-          <h2>Bhavika Jhawar</h2>
-          <dl>
-            <div><dt>Phone</dt><dd><a href="tel:+918983531669">+91 89835 31669</a></dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:bhavikajhawar@gmail.com">bhavikajhawar@gmail.com</a></dd></div>
-          </dl>
-        </div>
-      </article>
+<!-- CONTACT US -->
+<section class="sec partner on-photo contact-band" id="contact">
+  <div class="partner-bg"><img src="assets/team-on-beach.jpg" alt="" loading="lazy" style="object-position:50% 70%"></div>
+  <div class="wrap partner-grid">
+    <div>
+      <span class="eyebrow">Contact us</span>
+      <h2>Ready to be the change?</h2>
+      <p class="lede">Whatever your stream, there's a team for you: operations, business development, finance, events, social media. Come for the projects, stay for the people.</p>
+      <div class="ctas">
+        <a class="btn btn-y" href="https://ig.me/m/enactushrc" target="_blank" rel="noopener">Text @enactushrc on Instagram</a>
+        <a class="btn btn-o" href="https://www.linkedin.com/company/enactus-h-r-college/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+    <div class="join-card" data-reveal>
+      <a href="inaayat.html#partner"><div><small>Partner · Inaayat</small><b>Sponsor menstrual kits</b><span>For the next Give Her the Wings campaign.</span></div><i aria-hidden="true">→</i></a>
+      <a href="sanchay.html#partner"><div><small>Partner · Sanchay</small><b>Buy plastic credits</b><span>₹50 a credit, for Mumbai's coast.</span></div><i aria-hidden="true">→</i></a>
+      <a href="https://www.instagram.com/enactushrc/" target="_blank" rel="noopener"><div><small>Follow</small><b>@enactushrc</b><span>Everything we do, as it happens.</span></div><i aria-hidden="true">↗</i></a>
+    </div>
   </div>
 </section>
 </main>
